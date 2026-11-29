@@ -4,7 +4,7 @@
 const SITE = {
   defaultLang: "ar",                 // ar أو en
   whatsapp: "967770599017",
-  email: "",                         // اكتب إيميلك لإظهاره في قسم التواصل
+  email: "aboramyzaher13@gmail.com",                         // اكتب إيميلك لإظهاره في قسم التواصل
   gaId: "",                          // معرّف Google Analytics مثل G-XXXXXXXXXX
   social: {                          // الصق رابط كل حساب كاملاً. الفاضي لا يظهر.
     github: "https://github.com/Ragheb-Mohammed-Zaher",
@@ -12,7 +12,7 @@ const SITE = {
     facebook: "https://www.facebook.com/share/1YuJgbhznn/",
     linkedin: "https://www.linkedin.com/in/ragheb-zaher-bb136a452",
     telegram: "https://t.me/+967770599017",
-    youtube: ""
+    youtube: "https://youtube.com/@user-wc7md7st9n?si=ZsO2m7jo5bIofTsJ"
   }
 };
 
