@@ -90,7 +90,7 @@
     const rtl = l === "ar"; document.documentElement.lang = l; document.documentElement.dir = document.body.dir = rtl ? "rtl" : "ltr";
     $$("[data-i18n]").forEach(e => { e.innerHTML = rtl && AR[e.dataset.i18n] !== undefined ? AR[e.dataset.i18n] : e._en; });
     $("#languageToggle").textContent = rtl ? "EN" : "AR";
-    document.title = rtl ? "راغب ظاهر | مطوّر" : "Ragheb Zaher | Developer";
+    document.title = rtl ? "راغب زاهر | مطوّر" : "Ragheb Zaher | Developer";
     renderFilters(); renderProjects();
   }
   $("#languageToggle").addEventListener("click", () => applyLang(L === "ar" ? "en" : "ar"));
